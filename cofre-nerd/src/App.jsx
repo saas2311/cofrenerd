@@ -15,13 +15,10 @@ const App = () => {
       setError(null);
 
       try {
-        // GET usando Axios (conversão automática para JSON em response.data)
         const response = await axios.get(
           "https://pokeapi.co/api/v2/pokemon?limit=12"
         );
 
-        // Para cada pokémon buscamos os detalhes (nome + imagem) e
-        // transformamos em uma "carta" com preço fictício.
         const detalhes = await Promise.all(
           response.data.results.map((p) => axios.get(p.url))
         );

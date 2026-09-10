@@ -8,7 +8,7 @@ const Header = () => {
 
   return (
     <div className="header">
-      <h1>🃏 Cofre Nerd</h1>
+      <h1>Cofre Nerd</h1>
       <div className="cart-info">
         Carrinho: {totalItens} item(ns) - R$ {totalValor.toFixed(2)}
       </div>
